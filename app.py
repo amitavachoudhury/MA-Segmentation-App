@@ -29,7 +29,7 @@ st.caption("Binary segmentation: M–A constituent versus background")
 # --------------------------------------------------
 st.markdown(
     """
-    <a href="https://github.com/Amitava85/MA-Segmentation-App/blob/main/docs/docu.pdf"
+    <a href="https://github.com/amitavachoudhury/MA-Segmentation-App/blob/main/docs/docu.pdf"
        target="_blank"
        style="color:#1f77b4; font-weight:bold; text-decoration:none;">
        📘 Read Documentation
