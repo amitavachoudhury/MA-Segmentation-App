@@ -24,7 +24,19 @@ st.set_page_config(
 
 st.title("M–A Constituent Segmentation and Quantitative Analysis")
 st.caption("Binary segmentation: M–A constituent versus background")
-
+# --------------------------------------------------
+# Documentaion
+# --------------------------------------------------
+st.markdown(
+    """
+    <a href="https://raw.githubusercontent.com/Amitava85/MA-Segmentation-App/docu.pdf"
+       target="_blank"
+       style="color:#1f77b4; font-weight:bold; text-decoration:none;">
+       📘 Read Documentation
+    </a>
+    """,
+    unsafe_allow_html=True
+)
 
 # --------------------------------------------------
 # Hugging Face model repository
@@ -88,19 +100,7 @@ except Exception as e:
     st.error(f"Unable to load model: {e}")
     st.stop()
 
-# --------------------------------------------------
-# Documentaion
-# --------------------------------------------------
-st.markdown(
-    """
-    <a href="https://raw.githubusercontent.com/Amitava85/MA-Segmentation-App/main/docu.pdf"
-       target="_blank"
-       style="color:#1f77b4; font-weight:bold; text-decoration:none;">
-       📘 Read Documentation
-    </a>
-    """,
-    unsafe_allow_html=True
-)
+
 
 # --------------------------------------------------
 # Image upload and calibration
