@@ -88,6 +88,19 @@ except Exception as e:
     st.error(f"Unable to load model: {e}")
     st.stop()
 
+# --------------------------------------------------
+# Documentaion
+# --------------------------------------------------
+st.markdown(
+    """
+    <a href="https://raw.githubusercontent.com/Amitava85/MA-Segmentation-App/main/docu.pdf"
+       target="_blank"
+       style="color:#1f77b4; font-weight:bold; text-decoration:none;">
+       📘 Read Documentation
+    </a>
+    """,
+    unsafe_allow_html=True
+)
 
 # --------------------------------------------------
 # Image upload and calibration
@@ -251,3 +264,4 @@ if up:
         "MA_measurements.csv",
         "text/csv"
     )
+    
